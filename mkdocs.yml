@@ -31,4 +31,4 @@ nav:
     - Visualise linear relationships: features/scatterplot/index.md
     - Identify trends and seasonality over time: features/lineplot/index.md
     - Check correlations between features: features/correlation/index.md
-    - Quantify your intuition with linear regression: features/modelling/index.md
+    - Quantify your intuition with regression: features/modelling/index.md
